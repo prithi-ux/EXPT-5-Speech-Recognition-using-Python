@@ -8,11 +8,13 @@
 PC installed with SCILAB. 
 
 # PROGRAM: 
-<img width="370" height="400" alt="image" src="https://github.com/user-attachments/assets/96f52ed5-ad99-47a6-8949-ea8d0f455277" />
-<img width="293" height="260" alt="image" src="https://github.com/user-attachments/assets/2dd51262-09df-4c55-a76f-6b788d4d3625" />
+<img width="348" height="456" alt="image" src="https://github.com/user-attachments/assets/8eb94055-9844-452b-9690-e2dca05c6d92" />
+<img width="342" height="63" alt="image" src="https://github.com/user-attachments/assets/c496b8f3-b4fe-4d9c-ba5e-2b7157e4298c" />
+
 
 # OUTPUT: 
-<img width="331" height="383" alt="image" src="https://github.com/user-attachments/assets/97ef4906-a7a0-4a86-83cc-3a09b142bf77" />
+<img width="318" height="154" alt="image" src="https://github.com/user-attachments/assets/ca068fd4-5901-4d52-87da-be1b23af8f09" />
+
 
 # RESULT: 
 Thus the speech recognition using SCILAB was performed and verified.
